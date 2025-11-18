@@ -1,0 +1,233 @@
+[
+  {
+    "name": "DFA Definition",
+    "category": "definition",
+    "content": "A DFA is a 5-tuple M = (Q, Σ, δ, q0, F) where Q is a finite set of states, Σ is the input alphabet, δ: Q × Σ → Q is the transition function, q0 ∈ Q is the start state, and F ⊆ Q is the set of accepting states."
+  },
+  {
+    "name": "NFA Definition",
+    "category": "definition",
+    "content": "A nondeterministic finite automaton (NFA) is like a DFA but δ may map to sets of states and ε-transitions are allowed; NFAs and DFAs recognize the same class of languages (regular)."
+  },
+  {
+    "name": "Regular Language Closure Properties",
+    "category": "fact",
+    "content": "Regular languages are closed under union, concatenation, Kleene star, complement, intersection, reversal, and homomorphism. Closure properties are useful for building languages and proving non-regularity by contradiction."
+  },
+  {
+    "name": "Pumping Lemma for Regular Languages",
+    "category": "theorem",
+    "content": "If L is regular then there exists an integer p ≥ 1 such that for every string w ∈ L with |w| ≥ p, w can be written as w = xyz with |xy| ≤ p, |y| ≥ 1, and for all i ≥ 0, xy^i z ∈ L. Used to prove non-regularity."
+  },
+  {
+    "name": "Thompson Construction",
+    "category": "construction",
+    "content": "Thompson's construction converts a regular expression into an equivalent ε-NFA by composing small NFA fragments for concatenation, union, and Kleene star; it's the basis for many regex engines."
+  },
+  {
+    "name": "Subset Construction",
+    "category": "construction",
+    "content": "The subset (powerset) construction converts an NFA into an equivalent DFA by making DFA states out of sets of NFA states; ε-closures are included when needed."
+  },
+  {
+    "name": "Myhill-Nerode Theorem",
+    "category": "theorem",
+    "content": "A language L is regular iff the Myhill-Nerode equivalence relation has finitely many equivalence classes. Minimization of DFAs uses this relation."
+  },
+  {
+    "name": "Hopcroft DFA Minimization",
+    "category": "algorithm",
+    "content": "Hopcroft's algorithm minimizes a DFA in O(n log n) time by iteratively partitioning state sets; it's the standard efficient minimization method."
+  },
+  {
+    "name": "Chomsky Hierarchy",
+    "category": "fact",
+    "content": "The Chomsky hierarchy classifies grammars/languages: Type-3 (regular) ⊂ Type-2 (context-free) ⊂ Type-1 (context-sensitive) ⊂ Type-0 (recursively enumerable). Each level strictly generalizes the previous."
+  },
+  {
+    "name": "Context-Free Grammar (CFG)",
+    "category": "definition",
+    "content": "A CFG is a 4-tuple G = (V, Σ, R, S) with variables V, terminals Σ, production rules R of the form A → α (A ∈ V, α ∈ (V ∪ Σ)*), and start symbol S. CFGs generate context-free languages."
+  },
+  {
+    "name": "Pushdown Automaton (PDA)",
+    "category": "definition",
+    "content": "A PDA is like a finite automaton equipped with a stack. PDAs recognize exactly the context-free languages (nondeterministic PDAs correspond to CFGs)."
+  },
+  {
+    "name": "CYK Algorithm",
+    "category": "algorithm",
+    "content": "Cocke–Younger–Kasami (CYK) is a dynamic programming parser that decides membership for strings in a CNF grammar in O(n^3) time. Useful for parsing and grammar-based recognition."
+  },
+  {
+    "name": "Pumping Lemma for Context-Free Languages",
+    "category": "theorem",
+    "content": "An analogue of the pumping lemma exists for CFLs: long enough strings can be decomposed and certain substrings can be 'pumped' while staying in the language; used (with care) to show non-context-freeness."
+  },
+  {
+    "name": "Ogden's Lemma",
+    "category": "theorem",
+    "content": "Ogden's lemma is a stronger tool than the CFL pumping lemma; it marks positions in a string and guarantees a decomposition that can be pumped, useful for complex non-context-freeness proofs."
+  },
+  {
+    "name": "Decidability vs Recognizability",
+    "category": "concept",
+    "content": "A language is decidable if a Turing machine halts and accepts/rejects every input; it's (recursively) recognizable if a TM accepts strings in the language and either rejects or loops on others. Many problems are only recognizable, not decidable."
+  },
+  {
+    "name": "Post Correspondence Problem (PCP)",
+    "category": "theorem",
+    "content": "PCP is a classic undecidable decision problem: given a list of dominos (pairs of strings), deciding whether there's a matching sequence is undecidable. PCP is often used as a reduction source."
+  },
+  {
+    "name": "Church-Turing Thesis",
+    "category": "history",
+    "content": "The Church–Turing thesis posits that any effectively calculable function can be computed by a Turing machine; it's a foundational, informal principle connecting models of computation."
+  },
+  {
+    "name": "Alan Turing",
+    "category": "history",
+    "content": "Alan Turing's 1936 paper formalized the notion of computation via the Turing machine model and laid foundations for theoretical computer science and formal models of computation."
+  },
+  {
+    "name": "Stephen Kleene",
+    "category": "history",
+    "content": "Stephen Kleene proved the equivalence between regular expressions and finite automata and introduced Kleene star notation used in regex."
+  },
+  {
+    "name": "Rabin and Scott",
+    "category": "history",
+    "content": "Michael O. Rabin and Dana Scott (1959) published a foundational paper formalizing finite automata and their mathematical properties — a milestone in automata theory and formal languages."
+  },
+  {
+    "name": "Noam Chomsky",
+    "category": "history",
+    "content": "Noam Chomsky introduced the grammar hierarchy (Chomsky hierarchy) in the 1950s, connecting formal grammars to classes of languages and influencing linguistics and computer science."
+  },
+  {
+    "name": "Emil Post",
+    "category": "history",
+    "content": "Emil Post contributed to early decidability and production-system studies; Post systems and his work on recursively enumerable sets influenced computability theory."
+  },
+  {
+    "name": "Rice's Theorem",
+    "category": "theorem",
+    "content": "Rice's theorem states that any non-trivial semantic property of languages recognized by Turing machines is undecidable. It's a powerful negative result used in computability proofs."
+  },
+  {
+    "name": "Further Reading",
+    "category": "resources",
+    "content": "Recommended textbooks: Hopcroft & Ullman 'Introduction to Automata Theory, Languages, and Computation'; Sipser 'Introduction to the Theory of Computation'; For practical regex engines: Friedl 'Mastering Regular Expressions'."
+  },
+  {
+    "name": "What is an Automaton?",
+    "category": "overview",
+    "content": "An automaton (plural: automata) is a mathematical model of a discrete machine that reads a sequence of inputs (symbols) and changes state according to transition rules. Automata are used to define and recognize formal languages; common examples include finite automata, pushdown automata, and Turing machines."
+  },
+  {
+    "name": "Automaton vs. Machine",
+    "category": "concept",
+    "content": "'Automaton' emphasizes formal, state-based models used in language recognition and theory. 'Machine' is a broader term that includes implementations and physical devices. In theory, an automaton is an abstract machine described by states, transitions, input alphabet, and acceptance condition."
+  },
+  {
+    "name": "Automaton Language / Language of an Automaton",
+    "category": "definition",
+    "content": "The language recognized by an automaton is the set of input strings for which the automaton ends in an accepting configuration. For a DFA/NFA this is the set of strings leading from the start state to any accepting state. For PDAs/TMs acceptance may be by final state or other acceptance criteria."
+  },
+  {
+    "name": "Deterministic vs Nondeterministic",
+    "category": "concept",
+    "content": "A deterministic automaton has at most one transition for a given state and input symbol; a nondeterministic automaton may have several. For finite automata, determinism does not increase expressiveness (DFA = NFA in recognized languages), but it affects complexity and implementation."
+  },
+  {
+    "name": "ε-NFA (Epsilon-NFA)",
+    "category": "definition",
+    "content": "An ε-NFA allows transitions that consume no input (epsilon transitions). These transitions simplify construction (e.g., Thompson) and can be eliminated via ε-closure in the subset construction."
+  },
+  {
+    "name": "Language Classes and Corresponding Machines",
+    "category": "mapping",
+    "content": "Regular languages ↔ finite automata (DFA/NFA); Context-free languages ↔ pushdown automata (PDA); Context-sensitive languages ↔ linear-bounded automata; Recursively enumerable languages ↔ Turing machines. Each class has matching generative grammars and recognition models."
+  },
+  {
+    "name": "Formal Languages Basics",
+    "category": "definition",
+    "content": "A formal language is a set of finite strings over a finite alphabet. Languages are specified by grammars, automata, or algebraic/logic descriptions (regular expressions, context-free grammars, logical formulas)."
+  },
+  {
+    "name": "Regular Expressions and Automata",
+    "category": "concept",
+    "content": "Regular expressions describe regular languages; algorithms (Thompson, Glushkov, Brzozowski derivatives) convert between regexes and finite automata. Regular expressions are widely used in text processing and lexical analysis."
+  },
+  {
+    "name": "Historical Timeline (Concise)",
+    "category": "history",
+    "content": "Early 1930s: Formal models of computation emerge (Church, Turing). 1936: Turing machine introduced. 1951-1956: Kleene, McCarthy and others formalize recursion and regular sets; 1956-1959: Rabin & Scott formalize finite automata; 1956-1960s: Chomsky hierarchy introduced; 1960s-1970s: parsing theory and pushdown automata developed; 1970s-onward: complexity, decidability, verification, and applications expanded."
+  },
+  {
+    "name": "Foundational Contributors",
+    "category": "history",
+    "content": "Key figures: Alan Turing, Alonzo Church, Stephen Kleene, Michael Rabin, Dana Scott, Noam Chomsky, Emil Post, Ken Thompson, John Hopcroft, Jeffrey Ullman, and Michael Sipser. Their work shaped computation, automata theory, and language theory."
+  },
+  {
+    "name": "Example: Simple DFA",
+    "category": "example",
+    "content": "A DFA that recognizes binary strings with an even number of 1s: states {q0 (even), q1 (odd)}, start q0, transitions: δ(q0,0)=q0, δ(q0,1)=q1, δ(q1,0)=q1, δ(q1,1)=q0; accepting state {q0}."
+  },
+  {
+    "name": "Example: Pushdown Automaton",
+    "category": "example",
+    "content": "A PDA for balanced parentheses: push on '(' input, pop on ')' input; accept when input exhausted and stack empty. This recognizes the Dyck language of properly nested parentheses (a CFL)."
+  },
+  {
+    "name": "Applications of Automata",
+    "category": "application",
+    "content": "Lexical analysis, regex engines, protocol verification, model checking, compiler front-ends, control systems, digital circuits (finite-state controllers), natural language processing (grammar parsing), and runtime verification."
+  },
+  {
+    "name": "Automata in Verification & Model Checking",
+    "category": "application",
+    "content": "Model checking reduces verification problems to automata-theoretic questions: systems and properties are represented as automata, and emptiness/intersection checks determine correctness. Buchi automata extend finite automata to infinite words for verifying liveness properties."
+  },
+  {
+    "name": "Learning Automata (Grammatical Inference)",
+    "category": "research",
+    "content": "Algorithms exist to infer automata from examples (e.g., Angluin's L* algorithm learns minimal DFA from membership and equivalence queries). This area intersects machine learning and formal languages."
+  },
+  {
+    "name": "State Complexity and Trade-offs",
+    "category": "concept",
+    "content": "Transformations (NFA→DFA, regex→NFA) can blow up the number of states exponentially in the worst case. State complexity studies these trade-offs and lower/upper bounds for constructions."
+  },
+  {
+    "name": "Common Proof Techniques",
+    "category": "technique",
+    "content": "Induction, pumping lemmas, closure properties, Myhill-Nerode equivalence, reductions, and grammar normal forms (CNF, Greibach) are commonly used to prove language membership/non-membership, equivalence, and complexity results."
+  },
+  {
+    "name": "Grammar Normal Forms",
+    "category": "concept",
+    "content": "Chomsky Normal Form (CNF) and Greibach Normal Form (GNF) are standard forms for CFGs used in parsing and proofs (e.g., CYK requires CNF)."
+  },
+  {
+    "name": "Limits and Undecidability",
+    "category": "concept",
+    "content": "Many natural questions become undecidable at higher levels: emptiness and membership are decidable for regular/CFLs but many problems for context-sensitive and recursively enumerable languages are undecidable (Rice's theorem, PCP)."
+  },
+  {
+    "name": "Connections to Complexity Theory",
+    "category": "concept",
+    "content": "Automata models correspond to complexity classes under resource bounds: e.g., finite automata relate to regular languages (very low complexity), pushdown automata correspond to PTIME or NL under constraints, and Turing machines under time/space bounds give rise to complexity classes (P, NP, PSPACE)."
+  },
+  {
+    "name": "Practical Tips for Students",
+    "category": "advice",
+    "content": "Work examples by hand: design DFAs/NFAs, convert between regex/NFA/DFA, use pumping lemmas to attempt non-regularity proofs, practice CYK on small grammars, and study canonical constructions (subset, Thompson, Hopcroft)."
+  },
+  {
+    "name": "Online Resources",
+    "category": "resources",
+    "content": "MIT OpenCourseWare (Theory of Computation), Stanford lecture notes, Automata simulators (JFLAP), and academic surveys."
+  }
+]
+
